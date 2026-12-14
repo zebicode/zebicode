@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">🎮 ZEBICODE</h1>
+<p align="center"><strong>Indie games · Playable prototypes · Developer tools</strong></p>
+<p align="center">
+  <a href="https://github.com/zebicode?tab=repositories"><strong>▶ Browse repositories</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://zebicode.com">↗ zebicode.com</a>
+</p>
 
-<!--
-**zebicode/zebicode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## Select a mode
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Mode | What I build |
+| --- | --- |
+| 🎮 **Play** | Game prototypes that explore cozy worlds, isometric spaces, and tactile interactions. |
+| 🧰 **Build** | Reusable game systems and tools for prototyping. |
+| 🧪 **Experiment** | Small apps and interface experiments built around one idea at a time. |
+
+## Now prototyping
+
+**Çilli’nin Dükkânı** is a cozy florist game prototype. I’m exploring how to make arranging flowers and wrapping bouquets feel good to play, from the workbench interactions to the way the camera moves around the shop.
