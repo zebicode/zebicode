@@ -3,21 +3,12 @@
 <p align="center"><strong>Indie games · Playable prototypes · Developer tools</strong></p>
 
 <p align="center">
-  <a href="https://github.com/zebicode#play"><strong>▶ Play</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/zebicode#build"><strong>Build</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/zebicode#experiment"><strong>Experiment</strong></a> &nbsp;·&nbsp;
   <a href="https://zebicode.com">↗ zebicode.com</a>
 </p>
 
 ---
-
-## Play
-
-### Çilli’nin Dükkânı
-
-**In development · Cozy florist game**
-
-Arrange flowers, wrap bouquets, and move around an isometric florist shop. I’m prototyping the feel of the workbench interactions and the camera controls that let you pan and zoom around the shop.
 
 ## Build
 
