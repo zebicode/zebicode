@@ -8,6 +8,10 @@
   <a href="https://zebicode.com">↗ zebicode.com</a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zebicode/zebicode/main/moss-hop.gif" width="576" alt="Moss Hop, a looping pixel-art scene where a little moss creature hops across platforms and collects a star">
+</p>
+
 ---
 
 ## Build
