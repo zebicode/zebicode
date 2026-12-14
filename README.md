@@ -1,4 +1,4 @@
-<h1 align="center">🎮 ZEBICODE</h1>
+<h1 align="center">🎮 zebicode</h1>
 <p align="center"><strong>Indie games · Playable prototypes · Developer tools</strong></p>
 <p align="center">
   <a href="https://github.com/zebicode?tab=repositories"><strong>▶ Browse repositories</strong></a>
